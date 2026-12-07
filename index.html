@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IFTM REF — Estatísticas & Histórico do Campeonato</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="bref-header">
+    <div class="bref-header-inner">
+      <div class="brand-group" onclick="navigateTo('overview')">
+        <div class="brand-badge">
+          <span class="brand-main">IFTM</span>
+          <span class="brand-sub">REF</span>
+        </div>
+        <div class="brand-titles">
+          <h1>Copa IFTM — Portal Oficial de Estatísticas &amp; Histórico</h1>
+          <p id="headerSubtitle">Divisão Masculina • Edição 1 (2025.2), Edição 2 (2026.1) &amp; Edição 3 (2026.2)</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="selectors-stack">
+          <div class="control-box">
+            <label for="genderSelect">CATEGORIA:</label>
+            <select id="genderSelect" onchange="handleCategoryChange(this.value)">
+              <option value="M">Masculino</option>
+              <option value="F">Feminino</option>
+            </select>
+          </div>
+
+          <div class="control-box">
+            <label for="editionSelect">EDIÇÃO:</label>
+            <select id="editionSelect" onchange="handleEditionChange(this.value)">
+              <option value="ed3">Edição 3 (2026.2)</option>
+              <option value="ed2">Edição 2 (2026.1)</option>
+              <option value="ed1">Edição 1 (2025.2)</option>
+              <option value="career">Carreira (All-Time)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="search-wrapper">
+          <input
+            type="text"
+            id="playerSearch"
+            placeholder="Buscar atleta na categoria..."
+            autocomplete="off"
+            oninput="handleSearch(this.value)"
+            onfocus="handleSearch(this.value)"
+          />
+          <div id="searchDropdown" class="search-dropdown hidden"></div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="bref-nav">
+      <div class="bref-nav-inner">
+        <button class="nav-tab active" data-tab="overview" onclick="navigateTo('overview')">Resumo da Temporada</button>
+        <button class="nav-tab" data-tab="stats" onclick="navigateTo('stats')">Estatísticas &amp; Líderes</button>
+        <button class="nav-tab" data-tab="games" onclick="navigateTo('games')">Jogos &amp; Box Scores</button>
+        <button class="nav-tab" id="navDraftTab" data-tab="draft" onclick="navigateTo('draft')">Draft &amp; Elencos</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="bref-container">
+    <section id="appContent"></section>
+  </main>
+
+  <footer class="bref-footer">
+    <div class="bref-container">
+      <p><strong>IFTM REF</strong> — Arquivo Histórico Oficial • Padrão estatístico inspirado no Basketball Reference.</p>
+      <p class="footer-note">Regras oficiais: Atuações como <code>(sub)</code>, convidados pontuais e <code>DNP</code> não alteram médias regulares. Elegibilidade para prêmios: mínimo de 2 jogos na temporada regular. Finais e séries MD3 femininas contabilizadas conforme regulamento.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
