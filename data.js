@@ -573,7 +573,7 @@ const LEAGUE_DATA = {
               { player: "Pedrinho", pts: 2, reb: 4, ast: 6, stl: 0, blk: 1, to: 2 },
               { player: "Henrique", dnp: true },
               { player: "KH", pts: 13, reb: 9, ast: 3, stl: 1, blk: 0, to: 0 },
-              { player: "Marcus", pts: 0, reb: 0, ast: 0, stl: 0, blk: 0, to: 0 },
+              { player: "Marcus", dnp: true },
               { player: "Testa", pts: 8, reb: 15, ast: 0, stl: 0, blk: 0, to: 3 }
             ],
             boxB: [
@@ -635,7 +635,7 @@ const LEAGUE_DATA = {
             id: "ed3-g5", date: "12/12/2026", stage: "Fase de Grupos — 3ª Rodada", isPlayoff: false,
             teamA: "Os Primos", scoreA: 73, teamB: "La Grand Combinacion", scoreB: 89,
             boxA: [
-              { player: "Igor", pts: 33, reb: 8, ast: 2, stl: 4, blk: 0, to: 4 },
+              { player: "Igor", pts: 33, reb: 8, ast: 5, stl: 4, blk: 0, to: 4 },
               { player: "Araujo", pts: 6, reb: 0, ast: 1, stl: 1, blk: 0, to: 0 },
               { player: "Pedrinho", pts: 16, reb: 7, ast: 3, stl: 1, blk: 2, to: 3 },
               { player: "Henrique", pts: 8, reb: 17, ast: 6, stl: 0, blk: 0, to: 0 },
